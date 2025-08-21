@@ -1,0 +1,51 @@
+Student_ID,Gender,Age,Attendance (%),Study_Hours,Math_Score,Science_Score,English_Score,Survey_Response
+S001,Male,17,88,1,51,55,48,Disengaged
+S002,Female,18,74,4,78,68,80,Neutral
+S003,Male,18,60,5,41,42,74,Neutral
+S004,Male,15,84,4,42,59,58,Engaged
+S005,Male,17,66,5,88,99,87,Neutral
+S006,Female,19,68,5,76,98,55,Engaged
+S007,Male,17,83,3,88,75,42,Engaged
+S008,Male,19,60,5,95,58,59,Engaged
+S009,Male,15,67,4,56,65,63,Engaged
+S010,Female,16,83,5,98,42,93,Engaged
+S011,Male,18,70,3,88,58,95,Very Engaged
+S012,Male,15,76,3,41,59,72,Neutral
+S013,Male,18,67,4,41,71,63,Engaged
+S014,Male,16,94,2,67,46,91,Disengaged
+S015,Female,16,94,2,93,91,50,Neutral
+S016,Male,15,92,5,62,80,88,Neutral
+S017,Female,16,64,1,76,72,47,Engaged
+S018,Female,19,98,5,71,79,75,Very Engaged
+S019,Female,16,87,4,72,78,77,Engaged
+S020,Male,18,66,4,40,57,79,Very Engaged
+S021,Female,18,68,4,58,79,59,Disengaged
+S022,Male,18,67,4,41,40,74,Neutral
+S023,Female,18,71,4,92,50,87,Disengaged
+S024,Female,19,93,3,83,67,64,Very Engaged
+S025,Female,17,92,2,65,96,74,Very Engaged
+S026,Female,15,82,4,71,64,64,Disengaged
+S027,Female,18,83,1,45,89,68,Very Engaged
+S028,Female,16,96,1,71,62,57,Disengaged
+S029,Female,18,94,1,94,70,85,Neutral
+S030,Female,16,99,1,43,69,57,Disengaged
+S031,Male,16,81,3,94,81,41,Neutral
+S032,Male,18,86,1,50,74,93,Disengaged
+S033,Female,19,94,4,95,46,74,Very Engaged
+S034,Female,16,60,5,98,99,55,Disengaged
+S035,Female,16,94,1,56,55,80,Very Engaged
+S036,Male,18,96,3,77,65,75,Disengaged
+S037,Female,16,73,3,63,87,72,Disengaged
+S038,Male,16,62,1,44,96,43,Engaged
+S039,Male,18,60,5,91,91,72,Very Engaged
+S040,Male,18,64,1,73,99,53,Engaged
+S041,Male,15,85,3,45,88,60,Very Engaged
+S042,Male,19,73,2,61,41,87,Engaged
+S043,Female,19,98,4,50,40,59,Neutral
+S044,Female,16,86,3,87,87,95,Disengaged
+S045,Female,19,68,1,55,51,47,Very Engaged
+S046,Female,16,74,4,72,44,46,Very Engaged
+S047,Female,15,74,1,48,76,42,Disengaged
+S048,Male,18,85,1,99,71,56,Very Engaged
+S049,Female,18,72,2,98,98,72,Very Engaged
+S050,Female,18,91,4,45,94,87,Engaged
